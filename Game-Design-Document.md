@@ -1,5 +1,7 @@
 # Index
  [Introduction](https://github.com/creativecore30/FinalGame/wiki/Game-Design-Document#introduction"Introduction")
+ [Mechanics](https://github.com/creativecore30/FinalGame/wiki/Game-Design-Document#mechanics"Mechanics")
+
 
 # Introduction
 ## Overview
