@@ -1,5 +1,5 @@
 # Index
- [º Introduction](https://github.com/creativecore30/FinalGame/wiki/Game-Design-Document#introduction "Introduction")
+ [Introduction](https://github.com/creativecore30/FinalGame/wiki/Game-Design-Document#introduction "Introduction")
 
  [Mechanics](https://github.com/creativecore30/FinalGame/wiki/Game-Design-Document#mechanics"Mechanics")
 
