@@ -1,8 +1,8 @@
 ## Overview
-## Type
+### Type
 Run and gun/ plataform
 
-## View
+### View
 2.5D
 
-##Aesthetic
+### Aesthetic
