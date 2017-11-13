@@ -1,4 +1,4 @@
-# KeyBoard
+### KeyBoard
 
 ENTER/SPACE to select
 ESCAPE to go back.
