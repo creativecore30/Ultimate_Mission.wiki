@@ -5,4 +5,4 @@ En un futuro, tras  una guerra que ha asolado al mundo entero el mundo está en 
 Pero, tras un tiempo sin conflicto el nuevo líder de un grupo de estos vencedores quiere hacerse con el control de todo. Corre el rumor de que estuvo creando el con un grupo de subordinados un arma letal capaz de acabar con los que para el eran inferiores. La noticia llega a tu ciudad y debes hacer algo o todos los tuyos corren el peligro de perecer. 
 Tendrás que adentrarte en la ciudad y encontrar esa arma. Se rápido, se audaz y no permitas que te maten o tu todos los tuyos morirán.
 
- [Game Design Document](https://github.com/creativecore30/FinalGame/wiki/Game-Design-Document#index "Game Design Document")
+ 
