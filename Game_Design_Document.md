@@ -14,11 +14,11 @@
 - If you want to pick the items for heal your life  you must to touch them.
 
 ### Controls
-walk right: Key D
-Run right: SHIFT + Key D
-walk left: Key D
-Run left: SHIFT + Key A
-Basic jump: Space
-Basic gun: Key J.
-Strong gun: Key L.
+- walk right: Key D
+- Run right: SHIFT + Key D
+- walk left: Key D
+- Run left: SHIFT + Key A
+- Basic jump: Space
+- Basic gun: Key J.
+- Strong gun: Key L.
 
