@@ -1,8 +1,8 @@
 ## FINAL GAME
 
 INTRODUCTION
-
-En un futuro la humanidad a causa de las guerras y disputas estupidas a perdido mas de la pitad de su población. Las dos potencias  que sobrevivieron a esas guerras mas tarde, gracias al avance tecnologico que  hicieron se  han convertido en soberanos del mundo. Estos 2 se lo han repartido y viven tranquilamente en paz . Però en un momento de esta historia uno cree que es mas que el otro y merece el solo mandar. Con el tiempo  corren rumores de una invasión. 
-Tu personaje es un habitante de la famosa ciudad de tu region y gracias a espias han descubierto los planes de tu enemigo. Si no haces algo los planes del villano se llevaran a cabo gracias a una super arma que han desarrollado. Tu misión es robar esa arma y detener la invasión
+En un futuro, tras  una guerra que ha asolado al mundo entero el mundo está en ruinas. Los vencedores han obtenido, gracias a sus investigaciones antes y durante la guerra un poder tecnológico increíble y han vivido en paz años después de la gran catástrofe.
+Pero, tras un tiempo sin conflicto el nuevo líder de un grupo de estos vencedores quiere hacerse con el control de todo. Corre el rumor de que estuvo creando el con un grupo de subordinados un arma letal capaz de acabar con los que para el eran inferiores. La noticia llega a tu ciudad y debes hacer algo o todos los tuyos corren el peligro de perecer. 
+Tendrás que adentrarte en la ciudad y encontrar esa arma. Se rápido, se audaz y no permitas que te maten o tu todos los tuyos morirán.
 
  [Game Design Document](https://github.com/creativecore30/FinalGame/wiki/Game-Design-Document#index "Game Design Document")
