@@ -1,28 +1,23 @@
-## Mechanics
- List of mechanics and dynamics in the game
-- Basic mechanics:
+# Mechanics
+#### List of mechanics and dynamics in the game
 
-   - Move: the player will be able to move left and right
-   - Jumping: basic jump / double jump.
-   - Basic Shot: The attack will be a shoot. If you want to defeat the normal enemies of the level 1 you must done 3 shots. 
-     In the level 1 there is a boss. If you want to defeat him you must done twelve shots.
-   - Strong Shot: This attack is three times more power that basic shot. You can destroy basic enemies with only one shot 
-     of this. With four shot of this you can defeat the boss of level 1.
+##### Basic mechanics
+- Moving: the player will be able to move left and right. The player while is moving in the ground he has to state. (walk and run).
+- Jumping: basic jump / double jump.
+- Basic gun: shots that will kill all the basic enemies with three shoots, but it's not enough strong to kill the boss of each level. if you want to defeat the boss of level 1 you must done twenty-one normal gun or seven strong gun.
+- Strong gun: This will be a gun  that will kill all basic enemies with one shot.  It can kill the big tank enemies too. It has a cooldown so you can't use it repeatedly.
+- heal life: Around the level there are  items that you can pick for restore your life.
 
-- Dynamics:
-
-   - Attack while moving: you can attack while you move.
-   - Jump attack: attack while jumping. 
+#### Dynamics
+- Attack while you are moving: You can shoot while you move in the ground 
+- Attack while you are jumping: You can shoot while you are jumping ( basic jump and double jump).
+- If you want to pick the items for heal your life  you must to touch them.
 
 ### Controls
-
-- Walk left: Key A
-- Run left: SHIFT + Key A
 - walk right: Key D
 - Run right: SHIFT + Key D
-- Basic jump: SPACE
-- Double Jump: Duble SPACE
-- Normal shot: Key J
-- Stronger shot: Key L.
-
-
+- walk left: Key D
+- Run left: SHIFT + Key A
+- Basic jump: Space
+- Basic gun: Key J.
+- Strong gun: Key L.
