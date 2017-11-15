@@ -1,6 +1,6 @@
  - [Introduction](Introduction)
  - [Mechanics](Mechanics)
- - [Menus_and_Flow](Menus and Flow)
+ - [Menus/Flow](Menus/Flow)
  - [Game_Elements](Game_Elements)
  - [Levels](Levels)
  - [Commons_Objectives](Commons_Objectives)
