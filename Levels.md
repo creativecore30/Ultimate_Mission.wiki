@@ -6,3 +6,5 @@
 - Level 3: Defeat the FinalBoss.
 
 ##### Secondary objectives
+
+- Arrives to mini boss in the level 1 -2 with the powerup bar full and quite barlife.
