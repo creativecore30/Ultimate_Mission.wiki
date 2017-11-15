@@ -17,7 +17,9 @@ Futurista, violento, disparos, plataforma, ciudad.
 El objetivo del jugador es avanzar en direccion derecha hasta el final del nivel sin permitir que su barra de vida llege a 0. Tendra que eleminar a todos los enemigos de cada nivel disparando su arma. Hay 3 niveles, fuera de la ciudad, dentro de la ciudad y la sala del boss.
 
 ## Synopsis
+En un futuro, tras  una guerra que ha asolado al mundo entero el mundo está en ruinas. Los vencedores han obtenido, gracias a sus investigaciones antes y durante la guerra un poder tecnológico increíble y han vivido en paz años después de la gran catástrofe.
+Pero, tras un tiempo sin conflicto el nuevo líder de un grupo de estos vencedores quiere hacerse con el control de todo. Corre el rumor de que estuvo creando el con un grupo de subordinados un arma letal capaz de acabar con los que para el eran inferiores. La noticia llega a tu ciudad y debes hacer algo o todos los tuyos corren el peligro de perecer. 
+Tendrás que adentrarte en la ciudad y encontrar esa arma. Se rápido, se audaz y no permitas que te maten o tu todos los tuyos morirán.
 
-En un futuro la humanidad a causa de las guerras y disputas estupidas a perdido mas de la mitad de su población. Las dos potencias  que sobrevivieron a esas guerras mas tarde, gracias al avance tecnologico que  hicieron se  han convertido en soberanos del mundo. Estos 2 se lo han repartido y viven tranquilamente en paz . Però en un momento de esta historia uno cree que es mas que el otro y merece el solo mandar. Con el tiempo  corren rumores de una invasión. 
-Tu personaje es un habitante de la famosa ciudad de tu region y gracias a espias han descubierto los planes de tu enemigo. Si no haces algo los planes del villano se llevaran a cabo gracias a una super arma que han desarrollado. Tu misión es robar esa arma y salvar a los tuyos.
+
 
