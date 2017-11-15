@@ -1,6 +1,6 @@
 ## Navigation Controls
 #### Keyboard
-- Enter to select
+- ENTER to select
 - ESCAPE to go back.
 - W/A/S/D and arrows to select button.
 
