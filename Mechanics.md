@@ -1,7 +1,7 @@
 # Mechanics
 #### List of mechanics and dynamics in the game
 
-##### Basic mechanics
+#### Basic mechanics
 - Moving: the player will be able to move left and right. The player while is moving in the ground he has to state. (walk and run).
 - Jumping: basic jump / double jump.
 - Basic gun: shots that will kill all the basic enemies with three shoots, but it's not enough strong to kill the boss of each level. if you want to defeat the boss of level 1 you must done twenty-one normal gun or seven strong gun.
