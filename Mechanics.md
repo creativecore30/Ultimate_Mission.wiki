@@ -10,6 +10,6 @@
 
 Dynamics:
 
-Attack while moving: you can attack while you move.
-Jump attack: attack while jumping. 
+- Attack while moving: you can attack while you move.
+- Jump attack: attack while jumping. 
 
