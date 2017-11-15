@@ -1,8 +1,8 @@
 ## Navigation Controls
-- Keyboard
-Enter to select
-ESCAPE to go back.
-W/A/S/D and arrows to select button.
+#### Keyboard
+- Enter to select
+- ESCAPE to go back.
+- W/A/S/D and arrows to select button.
 
 ## Screens
 ### Mockup_title_screen
