@@ -8,12 +8,9 @@
 - Strong gun: This will be a gun  that will kill all basic enemies with one shot.  It can kill the big tank enemies too. It has a cooldown so you can't use it repeatedly.
 - heal life: Around the level there are  items that you can pick for restore your life.
 
-Dynamics
+#### Dynamics
 - Attack while you are moving: You can shoot while you move in the ground 
 - Attack while you are jumping: You can shoot while you are jumping ( basic jump and double jump).
+- If you want to pick the items for heal your life  you must to touch them.
 
 
-
-Attack while moving: you can attack while you move.
-Jump attack: attack while jumping. To attack certain points out of your reach.
-Jump wall to wall: you can jump from wall to wall while you are sliding on it to get to higher places of the level (or lower).
