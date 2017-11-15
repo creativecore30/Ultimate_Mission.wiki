@@ -13,4 +13,5 @@
 - Attack while you are jumping: You can shoot while you are jumping ( basic jump and double jump).
 - If you want to pick the items for heal your life  you must to touch them.
 
+### Controls
 
