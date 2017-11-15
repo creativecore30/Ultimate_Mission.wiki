@@ -1,6 +1,6 @@
 ## Mechanics
  List of mechanics and dynamics in the game
-- Basic mechanics:
+Basic mechanics:
 - Move: the player will be able to move left and right
 - Jumping: basic jump / double jump.
 - Basic Shot: The attack will be a shoot. If you want to defeat the normal enemies of the level 1 you must done 3 shots. On 
