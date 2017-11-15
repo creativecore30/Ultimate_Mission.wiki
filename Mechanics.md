@@ -21,3 +21,6 @@
 - Basic jump: Space
 - Basic gun: Key J.
 - Strong gun: Key L.
+
+## Cameras
+The camera follows to player, when he jump the exe Y of the camera no changes but when he makes a double jump the the position in the exe Y of the camera increase 
