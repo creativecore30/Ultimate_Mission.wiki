@@ -7,7 +7,7 @@ Run and gun/ plataform
 
 ### Aesthetic
 
-Cartoon 2D - 3D. 
+Cartoon 2D
 
 Adjectives:
 
