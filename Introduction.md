@@ -11,7 +11,7 @@ Cartoon 2D
 
 Adjectives:
 
-Futurista, violento, disparos, plataforma, ciudad.
+Futuristic, violence, guns, plataform, city.
 
 ## Gameplay
 The objective of the player is moving on right direction until the end of each level without your bar life be zero.
