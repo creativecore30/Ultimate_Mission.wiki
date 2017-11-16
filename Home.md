@@ -1,10 +1,7 @@
 ## THE ULTIMATE WEAPON
 
 ### Sinopsis
-En un futuro, tras  una guerra que ha asolado al mundo entero el mundo está en ruinas. Los vencedores han obtenido, gracias a sus investigaciones antes y durante la guerra un poder tecnológico increíble y han vivido en paz años después de la gran catástrofe.
-Pero, tras un tiempo sin conflicto el nuevo líder de un grupo de estos vencedores quiere hacerse con el control de todo. Corre el rumor de que estuvo creando el con un grupo de subordinados un arma letal capaz de acabar con los que para el eran inferiores. La noticia llega a tu ciudad y debes hacer algo o todos los tuyos corren el peligro de perecer. 
-Tendrás que adentrarte en la ciudad y encontrar esa arma. Se rápido, se audaz y no permitas que te maten o tu todos los tuyos morirán.
-
+In the future, It had been a world war and the earth is devastated. The winners of this, for all the investigation that they made before and while they were in war they got an amazing technological power. After this they lived in "peace" for many years. But, the successor of one of them think that he and his people are better that the rest and he has in mind to have the control of all. Whit the time you and your people saw how the relation with these person and his people it was worts. One day unfortunately you discover that they have been bulding a weapon of mass destruction. Your mission will be make yourself way in the city and to find these weapon of mass destruction and destroy it.
 ![Title_screen](https://github.com/creativecore30/FinalGame/blob/master/Mockups/mockup_title_screen.png "Title_screen")
 
  
