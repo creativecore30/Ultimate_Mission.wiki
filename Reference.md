@@ -1,3 +1,9 @@
+### Atomic Runner
+![Atomic Runner](https://github.com/creativecore30/FinalGame/blob/master/Assets/atomic-runner_reference.png "Atomic Runner")
+
+### Turrican 2
+![Turrican 2](https://github.com/creativecore30/FinalGame/blob/master/Assets/Turrican2_reference.png "Turrican 2")
+
 ### Blaster Master
 ![Blaster Master](https://github.com/creativecore30/FinalGame/blob/master/Assets/reference_blastermaster.png "Blaster Master")
 
