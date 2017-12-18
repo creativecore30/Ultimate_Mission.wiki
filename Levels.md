@@ -1,6 +1,6 @@
 ### Common Objectives
 
-#### objectives
+#### Objetivos
 
 - Nivel 1. Derrotar a los enemigos del nivel. No dejar que te maten ni ellos ni los elementos peligrosos del terreno.
 - Nivel 2. Derrotar a los enemigos del nivel. No dejar que te maten ni ellos ni los elementos peligrosos del terreno.
