@@ -1,10 +1,8 @@
 ### Common Objectives
 
-#### Primary objectives
+#### objectives
 
-- Level 1 - 2: Get the point A - B. In point B defeat the miniboss.
-- Level 3: Defeat the FinalBoss.
+- Nivel 1. Derrotar a los enemigos del nivel. No dejar que te maten ni ellos ni los elementos peligrosos del terreno.
+- Nivel 2. Derrotar a los enemigos del nivel. No dejar que te maten ni ellos ni los elementos peligrosos del terreno.
+- Level 3: Vencer al Boss y conseguir el objeto buscado.
 
-#### Secondary objectives
-
-- Arrives to mini boss in the level 1 -2 with the powerup bar full and quite barlife.
