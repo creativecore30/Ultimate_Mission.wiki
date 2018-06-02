@@ -20,7 +20,7 @@
 - Caminar a la derecha: Key D
 - Correr a la izquierda: SHIFT + Key A
 - Salto : Space
-- Disparo: Key J.
+- Disparo: Boton izquierdo del raton
 
 ## Cameras
 La cámara seguirá al jugador en todo momento.
