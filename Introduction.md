@@ -20,8 +20,7 @@ While you are playing have to kill all the enemies that you find. There are 3 le
 El objetivo es ir del punto A al punto B. Durante el Gameplay te encontraras enemigos que te dispararan o al chocar contigo restaran vida si eres hábil disparando o esquivándolos no tendrás problemas. Por el nivel habrán objetos que te restauraran la vida. Cuidado ademas de los enemigos habra entornos del nivel que te pueden herir o o matar al instante.
 
 ## Synopsis
-Tu personaje forma parte de una organización que se dedica a adiestrar a los mejores soldados y convertirlos en la élite de su organización. A los que continúan, se les asignan misiones cada vez mas peligrosas y al final para formar parte de esa honorable élite se ha de completar una misión en solitario sin ayuda a vida o muerte. La misión que se te ha ordenado es adentrarte en la base secreta de un científico que controla a unos robots y robar un objeto misterioso.
-
+Ultimate Mission es un juego Run and Gun 2D, su historia gira entorno a Víctor. Víctor es un soldado que pertenece a la organización militar HONOR SQUADRON y que ha sido entrenado desde que era un niño. Con los años ha ido subiendo de rango misión tras misión hasta conseguir el rango élite y convertirse en el mejor soldado de la HONOR SQUADRON. Un día la organización descubre el paradero de Kurt, un antiguo miembro de la organización que fue expulsado y juro vengarse. Además de su paradero también descubren que ha creado un ejército de robots asesinos y que planea usarlos para acabar con la HONOR SQUADRON. Ante esta amenaza y por proteger la vida de tus compañeros decides infiltrarte en sus tierras y acabar con él. 
 
 
 
