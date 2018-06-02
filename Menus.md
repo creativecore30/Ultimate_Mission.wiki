@@ -1,8 +1,5 @@
 ## Navigation Controls
-#### Keyboard
-- ENTER to select
-- ESCAPE to go back.
-- W/A/S/D and arrows to select button.
+- Mouse 
 
 
 ## Screens
