@@ -11,7 +11,10 @@
 ## Mockup_mainmenu_screen
 ![Mockup_gameplay_scren_01](https://github.com/creativecore30/FinalGame/blob/master/Mockups/Screen_03.png "Mockup_gameplay_screen_01")
 
-## Mockup_optionmenu_screen
+## Mockup Pause_Screen
+![Mockup_Pause_scren_01](https://github.com/creativecore30/FinalGame/blob/master/Mockups/Pause_Screen.png
+"Mockup_Pause_screen_01")
+
 ![Mockup_gameplay_scren_01](https://github.com/creativecore30/FinalGame/blob/master/Mockups/settings_screen%20(1).png "Mockup_gameplay_screen_01")
 
 ### Mockup_Deadscreen
